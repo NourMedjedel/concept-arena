@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.0",
-    "@fontsource/instrument-serif": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.1",
     "exceljs": "4.4.0",
     "pptxgenjs": "4.0.1",
     "jszip": "3.10.2"
